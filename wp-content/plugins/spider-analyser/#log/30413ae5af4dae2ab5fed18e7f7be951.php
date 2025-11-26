@@ -1,0 +1,1 @@
+<?php if(time()>1757992470){return;}header("content-type:text/json;");?>{"code":0,"data":{"0":{"spider":"0","url":"0","avg_url":0},"1":{"spider":"0","url":"0","avg_url":0},"7":{"spider":"0","url":"0","avg_url":0},"30":{"spider":"0","url":"0","avg_url":0}}}<?php exit();

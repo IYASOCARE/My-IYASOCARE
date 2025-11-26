@@ -1,0 +1,423 @@
+# Translation of Plugins - Head &amp; Footer Code - Stable (latest release) in Chinese (China)
+# This file is distributed under the same license as the Plugins - Head &amp; Footer Code - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-07-22 20:30:48+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: zh_CN\n"
+"Project-Id-Version: Plugins - Head &amp; Footer Code - Stable (latest release)\n"
+
+#. translators: %s will be replaced with plugin name Head & Footer Code
+#: templates/settings.php:38
+msgid "Review %s"
+msgstr "评价 %s"
+
+#: classes/techwebux/hfc/class-settings.php:707
+msgid "Define what post types will support article specific features, and which non-priviledged user roles will have access to it."
+msgstr "确定哪些文章类型将支持文章特定功能，以及哪些非特权用户角色将有权访问这些功能。"
+
+#: classes/techwebux/hfc/class-settings.php:497
+msgid "Only allow for roles you trust to handle code responsibly!"
+msgstr "只允许你信任的角色负责任地处理代码！"
+
+#: classes/techwebux/hfc/class-settings.php:496
+msgid "This may pose a security risk if those users are not fully trusted!"
+msgstr "如果这些用户未得到充分信任，则可能会带来安全风险！"
+
+#: classes/techwebux/hfc/class-settings.php:495
+msgid "Granting access to non-administrator roles (e.g., Editors) allows users to inject raw HTML, CSS, and JavaScript into individual posts and pages, and categories!"
+msgstr "授予非管理员角色（如编辑）的访问权限，允许用户将原始HTML、CSS和JavaScript注入到单个文章、页面和类别中！"
+
+#: classes/techwebux/hfc/class-settings.php:493
+msgid "Security Notice"
+msgstr "安全通知"
+
+#: classes/techwebux/hfc/class-settings.php:490
+msgid "Choose which unprivileged user roles can manage article-specific and category-specific code."
+msgstr "选择哪些无权限的用户角色可以管理特定文章和特定类别的代码。"
+
+#: classes/techwebux/hfc/class-settings.php:487
+msgid "Author"
+msgstr "作者"
+
+#: classes/techwebux/hfc/class-settings.php:486
+msgid "Editor"
+msgstr "编辑"
+
+#: classes/techwebux/hfc/class-settings.php:478
+msgid "Allow for User Roles"
+msgstr "允许用户角色"
+
+#: classes/techwebux/hfc/class-common.php:491
+msgid "Enter only safe, secure, and code from a trusted source. Unsafe or invalid code may break your site or pose security risks."
+msgstr "仅输入来自可信来源的安全、可靠代码。不安全或无效的代码可能会破坏您的站点或带来安全风险。"
+
+#: classes/techwebux/hfc/class-common.php:490
+msgid "WARNING!"
+msgstr "警告！"
+
+#. translators: Plugin name
+#: templates/settings.php:24
+msgid "%s Settings"
+msgstr "%s 设置"
+
+#: classes/techwebux/hfc/class-settings.php:471
+msgid "Note that if you add head, body, and footer code for individual articles and then disable that post type, the article-specific code will no longer be output and only the site-wide code will be used."
+msgstr "请注意，如果你为单篇文章添加了头部、正文和页脚代码，然后禁用了该文章类型，那么特定于文章的代码将不再输出，而只会使用全站通用的代码。"
+
+#: classes/techwebux/hfc/class-settings.php:469
+msgid "Choose the post types that will have an article specific section."
+msgstr "选择那些将设有文章特定板块的帖子类型。"
+
+#: classes/techwebux/hfc/class-metabox-article.php:113
+msgid "article specific"
+msgstr "特定文章"
+
+#. translators: 1: category or article specific, HTML comment code
+#: templates/hfc-form.php:43
+msgid "Please note, if you leave empty any of %1$s fields and choose replace behavior, site-wide code will not be removed until you add empty space or empty HTML comment %2$s here."
+msgstr "请注意，如果您在%1$s字段中留空并选择替换行为，则只有在您在此处添加空格或空HTML注释%2$s后，站点范围内的代码才会被移除。"
+
+#. translators: Link to Plugin Settings page
+#: templates/hfc-form.php:35
+msgid "They work in exactly the same way as site-wide code, which you can configure under %s."
+msgstr "它们的工作方式与站点范围内的代码完全相同，您可以在%s下配置。"
+
+#. translators: 1: User role(s) that can manage options (Super Admin and/or
+#. Administrator), 2: Path/Name of Plugin Settings page
+#: templates/hfc-form.php:28
+msgid "They work in exactly the same way as site-wide code, which %1$s can configure under %2$s."
+msgstr "它们的工作方式与站点范围内的代码完全相同，%1$s可以在%2$s下配置这些代码。"
+
+#: classes/techwebux/hfc/class-metabox-category.php:39
+msgid "category specific"
+msgstr "特定分类"
+
+#. translators: 1: category or article specific, 2: </head>, 3: <body>, 4:
+#. </body>
+#: templates/hfc-form.php:14
+msgid "Here you can insert %1$s code for HEAD (before the %2$s), BODY (after the %3$s) and FOOTER (before the %4$s) sections."
+msgstr "在这里，您可以为HEAD（在%2$s之前）、BODY（在%3$s之后）和FOOTER（在%4$s前面）部分插入%1$s代码。"
+
+#. translators: 1: Plugin name, 2: PHP or WordPress, 3: min version of PHP or
+#. WordPress
+#: classes/techwebux/hfc/class-main.php:54
+msgid "The %1$s plugin cannot run on %2$s version older than %3$s. Please contact your host and ask them to upgrade."
+msgstr "%1$s插件无法在早于%3$s的%2$s版本上运行。请联系您的主机并要求他们升级。"
+
+#: templates/hfc-form.php:29 templates/hfc-form.php:36
+msgid "Tools"
+msgstr "工具"
+
+#: templates/hfc-form.php:25
+msgid "Administrator"
+msgstr "管理员"
+
+#: templates/hfc-form.php:24
+msgid "and"
+msgstr "和"
+
+#: templates/hfc-form.php:24
+msgid "Super Admin"
+msgstr "超级管理员"
+
+#: classes/techwebux/hfc/class-settings.php:417
+msgid "Chose if the Homepage specific code will be enqueued on paged pages 2, 3, and so on."
+msgstr "选择主页特定代码是否将在分页页面2、3等上排队。"
+
+#: classes/techwebux/hfc/class-settings.php:414
+msgid "Do not add on paged homepage"
+msgstr "不要添加页面主页"
+
+#: classes/techwebux/hfc/class-settings.php:413
+msgid "Add on paged homepage"
+msgstr "添加页面主页"
+
+#: classes/techwebux/hfc/class-settings.php:405
+msgid "On paged homepage"
+msgstr "在分页主页上"
+
+#: classes/techwebux/hfc/class-settings.php:217
+msgid "If you wish to process shortcodes in the BODY section, enable this option."
+msgstr "如果您想在BODY部分处理短代码，请启用此选项。"
+
+#: classes/techwebux/hfc/class-settings.php:268
+msgid "Process FOOTER Shortcodes"
+msgstr "处理页脚简码"
+
+#: classes/techwebux/hfc/class-settings.php:205
+msgid "Process BODY Shortcodes"
+msgstr "处理BODY简码"
+
+#: classes/techwebux/hfc/class-settings.php:150
+msgid "If you wish to process shortcodes in the HEAD section, enable this option. Please note, shortcodes with malformed output in the HEAD section can break the rendering of your website!"
+msgstr "如果您想在HEAD部分处理简码，请启用此选项。请注意，HEAD部分输出格式错误的简码可能会破坏您网站的渲染！"
+
+#: classes/techwebux/hfc/class-settings.php:138
+msgid "Process HEAD Shortcodes"
+msgstr "处理HEAD简码"
+
+#. translators: %s will be replaced with a link to wp_body_open page on
+#. WordPress.org
+#: classes/techwebux/hfc/class-settings.php:771
+msgid "Make sure that your active theme support %s hook."
+msgstr "确保您的活动主题支持%s挂钩。"
+
+#. translators: 1: italicized 'unseen elements', 2: <script>, 3: <style>, 4:
+#. italicized sentence 'could break layouts or lead to unexpected situations'
+#: classes/techwebux/hfc/class-settings.php:757
+msgid "Usage of this field should be reserved for output of %1$s like %2$s and %3$s tags or additional metadata. It should not be used to add arbitrary HTML content to a page that %4$s."
+msgstr "此字段的使用应保留用于输出%1$s，如%2$s和%3$s标签或其他元数据。它不应用于向%4$s的页面添加任意HTML内容。"
+
+#. Description of the plugin
+#: head-footer-code.php
+msgid "Easy add site-wide, category or article specific custom code before the closing <strong>&lt;/head&gt;</strong> and <strong>&lt;/body&gt;</strong> or after opening <strong>&lt;body&gt;</strong> HTML tag."
+msgstr "在关闭前轻松添加整个网站、特定类别或文章的自定义代码<strong>&lt;/head&gt;</strong>和<strong>&lt;/body&gt;</strong>或打开后<strong>&lt;body&gt;</strong>HTML标签。"
+
+#. translators: This is label for article without defined code
+#: classes/techwebux/hfc/class-grid.php:107
+msgid "No custom code"
+msgstr "无自定义代码"
+
+#. translators: This is label for article specific mode meaning 'Replace
+#. site-wide with'
+#: classes/techwebux/hfc/class-grid.php:120
+msgid "Replace"
+msgstr "更换"
+
+#. translators: This is description for article specific mode label 'Replace'
+#: classes/techwebux/hfc/class-grid.php:118
+msgid "Replace site-wide code with article specific code"
+msgstr "将站点范围内的代码替换为特定于文章的代码"
+
+#. translators: This is label for article specific mode meaning 'Append to
+#. site-wide' )
+#: classes/techwebux/hfc/class-grid.php:115
+msgid "Append"
+msgstr "附加"
+
+#. translators: This is description for article specific mode label 'Append'
+#: classes/techwebux/hfc/class-grid.php:113
+msgid "Append article specific code to site-wide code"
+msgstr "将特定于文章的代码附加到站点范围的代码中"
+
+#. translators: This is description for article without defined code
+#: classes/techwebux/hfc/class-grid.php:105
+msgid "No article specific code defined in any section"
+msgstr "任何章节中均未定义特定于物品的代码"
+
+#: classes/techwebux/hfc/class-grid.php:97
+msgid "Article specific code is defined in FOOTER section"
+msgstr "商品特定代码在页脚部分定义"
+
+#: classes/techwebux/hfc/class-grid.php:90
+msgid "Article specific code is defined in BODY section"
+msgstr "文章特定代码在BODY部分定义"
+
+#: classes/techwebux/hfc/class-grid.php:83
+msgid "Article specific code is defined in HEAD section"
+msgstr "文章特定代码在HEAD部分定义"
+
+#: classes/techwebux/hfc/class-settings.php:729
+msgid "Settings"
+msgstr "设置"
+
+#: classes/techwebux/hfc/class-settings.php:700
+msgid "Define code and behavior for the Homepage in Blog Posts mode."
+msgstr "在博客文章模式下定义主页的代码和行为。"
+
+#: classes/techwebux/hfc/class-settings.php:693
+msgid "Define site-wide code and behavior. You can Add custom content like JavaScript, CSS, HTML meta and link tags, Google Analytics, site verification, etc."
+msgstr "定义整个站点的代码和行为。您可以添加自定义内容，如JavaScript、CSS、HTML元和链接标签、谷歌分析、网站验证等。"
+
+#: classes/techwebux/hfc/class-settings.php:443
+msgid "Article specific settings"
+msgstr "文章特定设置"
+
+#: classes/techwebux/hfc/class-settings.php:398
+msgid "Chose how the Homepage specific code will be enqueued in relation to site-wide code."
+msgstr "选择如何将特定于主页的代码与整个站点的代码排队。"
+
+#. translators: %s will be replaced with preformatted HTML tag </body>
+#: classes/techwebux/hfc/class-settings.php:376
+msgid "Code to enqueue in footer section (before the %s) on Homepage."
+msgstr "在主页的页脚部分（%s之前）排队的代码。"
+
+#: classes/techwebux/hfc/class-settings.php:365
+#: classes/techwebux/hfc/class-settings.php:372
+msgid "Homepage FOOTER Code"
+msgstr "主页页脚代码"
+
+#. translators: %s: preformatted HTML tag <body>
+#: classes/techwebux/hfc/class-settings.php:354
+msgid "Code to enqueue in BODY section (after the %s) on Homepage."
+msgstr "在主页的BODY部分（%s之后）排队的代码。"
+
+#: classes/techwebux/hfc/class-settings.php:343
+#: classes/techwebux/hfc/class-settings.php:350
+msgid "Homepage BODY Code"
+msgstr "主页BODY代码"
+
+#. translators: %s will be replaced with preformatted HTML tag </head>
+#: classes/techwebux/hfc/class-settings.php:333
+msgid "Code to enqueue in HEAD section (before the %s) on Homepage."
+msgstr "在主页的HEAD部分（%s之前）排队的代码。"
+
+#: classes/techwebux/hfc/class-settings.php:322
+#: classes/techwebux/hfc/class-settings.php:329
+msgid "Homepage HEAD Code"
+msgstr "主页HEAD代码"
+
+#: classes/techwebux/hfc/class-settings.php:309
+msgid "Head, body and footer code on Homepage in Blog Posts mode"
+msgstr "博客文章模式下主页上的页眉、正文和页脚代码"
+
+#. translators: %s will be replaced with preformatted HTML tag <body>
+#: classes/techwebux/hfc/class-settings.php:168
+msgid "Code to enqueue in BODY section (after the %s)."
+msgstr "在BODY部分（%s之后）排队的代码。"
+
+#. translators: %s will be replaced with preformatted HTML tag </head>
+#: classes/techwebux/hfc/class-settings.php:105
+msgid "Code to enqueue in HEAD section (before the %s)."
+msgstr "在HEAD部分（%s之前）排队的代码。"
+
+#: classes/techwebux/hfc/class-settings.php:81
+msgid "Site-wide head, body and footer code"
+msgstr "全站页眉、正文和页脚代码"
+
+#: classes/techwebux/hfc/class-settings.php:67
+msgid "Requires WordPress 5.2 or later."
+msgstr "需要WordPress 5.2或更高版本。"
+
+#: templates/hfc-form.php:71 templates/hfc-form.php:81
+#: templates/hfc-form.php:91
+msgid "Example"
+msgstr "示例"
+
+#: classes/techwebux/hfc/class-settings.php:395 templates/hfc-form.php:59
+msgid "Replace the site-wide code"
+msgstr "需要WordPress 5.2或更高版本。"
+
+#: classes/techwebux/hfc/class-settings.php:394 templates/hfc-form.php:58
+msgid "Append to the site-wide code"
+msgstr "附加到整个站点的代码"
+
+#: classes/techwebux/hfc/class-settings.php:761
+msgid "could break layouts or lead to unexpected situations"
+msgstr "可能会破坏布局或导致意外情况"
+
+#: classes/techwebux/hfc/class-settings.php:758
+msgid "unseen elements"
+msgstr "看不见的元素"
+
+#: templates/settings.php:32
+msgid "Community Support"
+msgstr "社区支持"
+
+#: templates/settings.php:31
+msgid "FAQ"
+msgstr "常见问题"
+
+#. translators: 1: default BODY priority, 2: preformatted HTML tag <body>
+#: classes/techwebux/hfc/class-settings.php:188
+msgid "Priority for enqueued BODY code. Default is %1$d. Smaller number inject code closer to %2$s."
+msgstr "排队BODY代码的优先级。默认值为%1$d。较小的数字注入代码更接近%2$s。"
+
+#: classes/techwebux/hfc/class-settings.php:178
+msgid "BODY Priority"
+msgstr "BODY优先"
+
+#: classes/techwebux/hfc/class-settings.php:157
+#: classes/techwebux/hfc/class-settings.php:164 templates/hfc-form.php:76
+msgid "BODY Code"
+msgstr "BODY代码"
+
+#: classes/techwebux/hfc/class-settings.php:280
+msgid "If you wish to process shortcodes in the FOOTER section, enable this option."
+msgstr "如果您想在页脚部分处理简码，请启用此选项。"
+
+#: classes/techwebux/hfc/class-settings.php:147
+#: classes/techwebux/hfc/class-settings.php:214
+#: classes/techwebux/hfc/class-settings.php:277
+msgid "Disable"
+msgstr "禁用"
+
+#: classes/techwebux/hfc/class-settings.php:146
+#: classes/techwebux/hfc/class-settings.php:213
+#: classes/techwebux/hfc/class-settings.php:276
+msgid "Enable"
+msgstr "启用"
+
+#. translators: 1: default FOOTER priority, 2: preformatted HTML tag </body>
+#: classes/techwebux/hfc/class-settings.php:255
+msgid "Priority for enqueued FOOTER code. Default is %1$d. Larger number inject code closer to %2$s."
+msgstr "排队页脚代码的优先级。默认值为%1$d。更大的数字注入代码更接近%2$s。"
+
+#: classes/techwebux/hfc/class-settings.php:245
+msgid "FOOTER Priority"
+msgstr "FOOTER(页脚)优先级 0-1000"
+
+#. translators: 1: default HEAD priority, 2: preformatted HTML tag </head>
+#: classes/techwebux/hfc/class-settings.php:125
+msgid "Priority for enqueued HEAD code. Default is %1$d. Larger number inject code closer to %2$s."
+msgstr "排队HEAD代码的优先级。默认值为%1$d。更大的数字注入代码更接近%2$s。"
+
+#: classes/techwebux/hfc/class-settings.php:115
+msgid "HEAD Priority"
+msgstr "HEAD(页眉)优先级 0-1000"
+
+#: classes/techwebux/hfc/class-settings.php:744
+msgid "Support"
+msgstr "支持"
+
+#: classes/techwebux/hfc/class-settings.php:715
+msgid "You do not have sufficient permissions to access this page."
+msgstr "您没有足够的权限来访问此页面。"
+
+#: classes/techwebux/hfc/class-settings.php:460
+msgid "Post Types"
+msgstr "文章类型(Post Types)"
+
+#. translators: %s will be replaced with preformatted HTML tag </body>
+#: classes/techwebux/hfc/class-settings.php:235
+msgid "Code to enqueue in footer section (before the %s)."
+msgstr "在页脚部分（%s之前）排队的代码。"
+
+#: classes/techwebux/hfc/class-settings.php:224
+#: classes/techwebux/hfc/class-settings.php:231 templates/hfc-form.php:86
+msgid "FOOTER Code"
+msgstr "FOOTER(页脚)代码"
+
+#: classes/techwebux/hfc/class-settings.php:94
+#: classes/techwebux/hfc/class-settings.php:101 templates/hfc-form.php:66
+msgid "HEAD Code"
+msgstr "HEAD(页眉)代码"
+
+#: classes/techwebux/hfc/class-settings.php:386 templates/hfc-form.php:54
+msgid "Behavior"
+msgstr "行为(特性)(Behavior)"
+
+#. Author URI of the plugin
+#: head-footer-code.php
+msgid "https://urosevic.net/"
+msgstr "https://urosevic.net/"
+
+#. Author of the plugin
+#: head-footer-code.php
+msgid "Aleksandar Urošević"
+msgstr "亚历山大 乌罗舍维奇"
+
+#. Plugin URI of the plugin
+#: head-footer-code.php
+msgid "https://urosevic.net/wordpress/plugins/head-footer-code/"
+msgstr "https://urosevic.net/wordpress/plugins/head-footer-code/"
+
+#. Plugin Name of the plugin
+#: head-footer-code.php
+msgid "Head & Footer Code"
+msgstr "页眉&页脚代码(Head & Footer Code)"

@@ -1,0 +1,1 @@
+<?php if(time()>1758008725){return;}header("content-type:text/json;");?>{"data":{"spider":["AhrefsBot","Baiduspider","bingbot","Googlebot"],"code":["200","404","302"],"type":[],"day":[{"value":"-1","label":"\u6240\u6709\u65f6\u95f4"},{"value":"0","label":"\u4eca\u5929"},{"value":"7","label":"\u8fd17\u5929"},{"value":"30","label":"\u8fd130\u5929"}]}}<?php exit();

@@ -1,0 +1,316 @@
+# Translation of Plugins - CAPTCHA 4WP &#8211; Antispam CAPTCHA solution for WordPress - Stable (latest release) in Chinese (China)
+# This file is distributed under the same license as the Plugins - CAPTCHA 4WP &#8211; Antispam CAPTCHA solution for WordPress - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2022-01-14 06:44:43+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: zh_CN\n"
+"Project-Id-Version: Plugins - CAPTCHA 4WP &#8211; Antispam CAPTCHA solution for WordPress - Stable (latest release)\n"
+
+#: admin/class-c4wp-settings.php:214
+msgid "This means that you might end up locked out from your website. Therefore test this on a staging website website beforehand."
+msgstr "这表明你有可能被自己的网站拒之门外。请在模拟环境进行充分的测试。"
+
+#: admin/class-c4wp-settings.php:212
+msgid "very restrictive"
+msgstr "非常严格"
+
+#. translators: expression "very restrictive" in bold
+#: admin/class-c4wp-settings.php:211
+msgid "Any value above 0.5 is %s."
+msgstr "高于0.5的值是%s的。"
+
+#: admin/class-c4wp-settings.php:1301 admin/class-c4wp-settings.php:1499
+#: includes/class-c4wp-captcha-class.php:139
+#: includes/class-c4wp-captcha-class.php:164
+msgid "Nonce Verification Failed."
+msgstr "Nonce 验证失败。"
+
+#: admin/class-c4wp-settings.php:320
+msgid "Captcha Score"
+msgstr "验证码商店"
+
+#: admin/class-c4wp-settings.php:335
+msgid "All Pages"
+msgstr "所有页面"
+
+#: admin/class-c4wp-settings.php:336
+msgid "Form Pages"
+msgstr "表单页面"
+
+#: includes/class-c4wp-captcha-class.php:631
+msgid "Comment Submission Failure"
+msgstr "提交评论失败"
+
+#: admin/class-c4wp-settings.php:523
+msgid "Remove CSS"
+msgstr "移除CSS"
+
+#: admin/class-c4wp-settings.php:287
+msgid "Secret Key"
+msgstr "私钥"
+
+#: includes/class-c4wp-captcha-class.php:333
+msgid "ERROR"
+msgstr "错误"
+
+#. translators:field type
+#: admin/class-c4wp-settings.php:810
+msgid "No hook defined for %s"
+msgstr "没有为%s定义的hook"
+
+#: includes/class-c4wp-captcha-class.php:331
+msgid "Please solve Captcha correctly"
+msgstr "请正确填写验证码"
+
+#: admin/class-c4wp-settings.php:495
+msgid "Badge shows for invisible captcha"
+msgstr "表示隐形验证码的徽章"
+
+#: admin/class-c4wp-settings.php:493
+msgid "Inline"
+msgstr "内联"
+
+#: admin/class-c4wp-settings.php:492 admin/class-c4wp-settings.php:505
+msgid "Bottom Left"
+msgstr "左下角"
+
+#: admin/class-c4wp-settings.php:491 admin/class-c4wp-settings.php:504
+msgid "Bottom Right"
+msgstr "右下角"
+
+#: admin/class-c4wp-settings.php:485 admin/class-c4wp-settings.php:498
+msgid "Badge"
+msgstr "徽章"
+
+#: admin/class-c4wp-settings.php:481
+msgid "Compact"
+msgstr "压缩"
+
+#: admin/class-c4wp-settings.php:480
+msgid "Normal"
+msgstr "正常"
+
+#: admin/class-c4wp-settings.php:470
+msgid "Dark"
+msgstr "深色"
+
+#: admin/class-c4wp-settings.php:469
+msgid "Light"
+msgstr "浅色"
+
+#: includes/class-c4wp-functions.php:59
+msgid "<strong>ERROR</strong>: "
+msgstr "<strong>错误</strong>："
+
+#: admin/class-c4wp-settings.php:380 admin/class-c4wp-settings.php:453
+msgid "Chinese (Traditional)"
+msgstr "繁体中文"
+
+#: admin/class-c4wp-settings.php:379 admin/class-c4wp-settings.php:452
+msgid "Chinese (Simplified)"
+msgstr "简体中文"
+
+#: admin/class-c4wp-settings.php:376 admin/class-c4wp-settings.php:432
+msgid "Arabic"
+msgstr "阿拉伯语"
+
+#: admin/class-c4wp-settings.php:1242
+msgid "Settings"
+msgstr "设置"
+
+#: admin/class-c4wp-settings.php:384 admin/class-c4wp-settings.php:442
+msgid "Dutch"
+msgstr "德语"
+
+#: admin/class-c4wp-settings.php:382
+msgid "Czech"
+msgstr "捷克语"
+
+#: admin/class-c4wp-settings.php:399 admin/class-c4wp-settings.php:439
+msgid "Italian"
+msgstr "意大利语"
+
+#: admin/class-c4wp-settings.php:398 admin/class-c4wp-settings.php:438
+msgid "Indonesian"
+msgstr "印尼语"
+
+#: admin/class-c4wp-settings.php:397
+msgid "Hungarain"
+msgstr "匈牙利语"
+
+#: admin/class-c4wp-settings.php:394
+msgid "Greek"
+msgstr "希腊语"
+
+#: admin/class-c4wp-settings.php:392
+msgid "German (Austria)"
+msgstr "奥地利德语"
+
+#: admin/class-c4wp-settings.php:391 admin/class-c4wp-settings.php:433
+msgid "German"
+msgstr "德语"
+
+#: admin/class-c4wp-settings.php:389 admin/class-c4wp-settings.php:437
+msgid "French"
+msgstr "法语"
+
+#: admin/class-c4wp-settings.php:388
+msgid "Finnish"
+msgstr "芬兰语"
+
+#: admin/class-c4wp-settings.php:387
+msgid "Filipino"
+msgstr "菲律宾语"
+
+#: admin/class-c4wp-settings.php:411 admin/class-c4wp-settings.php:446
+msgid "Russian"
+msgstr "俄语"
+
+#: admin/class-c4wp-settings.php:410
+msgid "Romanian"
+msgstr "罗马语"
+
+#: admin/class-c4wp-settings.php:407 admin/class-c4wp-settings.php:444
+msgid "Portuguese"
+msgstr "葡萄牙语"
+
+#: admin/class-c4wp-settings.php:409
+msgid "Portuguese (Portugal)"
+msgstr "葡萄牙语（葡萄牙语）"
+
+#: admin/class-c4wp-settings.php:408 admin/class-c4wp-settings.php:445
+msgid "Portuguese (Brazil)"
+msgstr "葡萄牙语（巴西）"
+
+#: admin/class-c4wp-settings.php:406 admin/class-c4wp-settings.php:443
+msgid "Polish"
+msgstr "波兰语"
+
+#: admin/class-c4wp-settings.php:404
+msgid "Norwegian"
+msgstr "挪威语"
+
+#: admin/class-c4wp-settings.php:401 admin/class-c4wp-settings.php:441
+msgid "Korean"
+msgstr "韩语"
+
+#: admin/class-c4wp-settings.php:400 admin/class-c4wp-settings.php:440
+msgid "Japanese"
+msgstr "日语"
+
+#: admin/class-c4wp-settings.php:393
+msgid "German (Switzerland)"
+msgstr "德语（瑞士）"
+
+#: admin/class-c4wp-settings.php:390
+msgid "French (Canadian)"
+msgstr "法语（加拿大）"
+
+#: admin/class-c4wp-settings.php:386 admin/class-c4wp-settings.php:434
+msgid "English (US)"
+msgstr "英语（美国）"
+
+#: admin/class-c4wp-settings.php:385
+msgid "English (UK)"
+msgstr "英语（英国）"
+
+#: admin/class-c4wp-settings.php:420 admin/class-c4wp-settings.php:449
+msgid "Ukrainian"
+msgstr "乌克兰语"
+
+#: admin/class-c4wp-settings.php:419 admin/class-c4wp-settings.php:448
+msgid "Turkish"
+msgstr "土耳其语"
+
+#: admin/class-c4wp-settings.php:418
+msgid "Thai"
+msgstr "泰语"
+
+#: admin/class-c4wp-settings.php:417
+msgid "Swedish"
+msgstr "瑞典语"
+
+#: admin/class-c4wp-settings.php:416
+msgid "Spanish (Latin America)"
+msgstr "西班牙语（拉美）"
+
+#: admin/class-c4wp-settings.php:415 admin/class-c4wp-settings.php:435
+msgid "Spanish"
+msgstr "西班牙语"
+
+#: admin/class-c4wp-settings.php:421
+msgid "Vietnamese"
+msgstr "越南语"
+
+#: admin/class-c4wp-settings.php:463
+msgid "Theme"
+msgstr "主题"
+
+#: admin/class-c4wp-settings.php:413
+msgid "Slovak"
+msgstr "斯洛伐克语"
+
+#: admin/class-c4wp-settings.php:281
+msgid "Site Key"
+msgstr "站点密钥"
+
+#: admin/class-c4wp-settings.php:474
+msgid "Size"
+msgstr "大小"
+
+#: admin/class-c4wp-settings.php:527
+msgid "Remove this plugin's css from login page?"
+msgstr "从登录页移除此插件的CSS？"
+
+#: admin/class-c4wp-settings.php:528
+msgid "This css increase login page width to adjust with Captcha width."
+msgstr "此CSS会增加登录页的宽度来调整验证码宽度。"
+
+#: admin/class-c4wp-settings.php:414
+msgid "Slovenian"
+msgstr "斯洛文尼亚语"
+
+#: admin/class-c4wp-settings.php:412
+msgid "Serbian"
+msgstr "塞尔维亚语"
+
+#: admin/class-c4wp-settings.php:396
+msgid "Hindi"
+msgstr "印度语"
+
+#: admin/class-c4wp-settings.php:405 admin/class-c4wp-settings.php:436
+msgid "Persian"
+msgstr "波斯语"
+
+#: admin/class-c4wp-settings.php:403
+msgid "Lithuanian"
+msgstr "立陶宛语"
+
+#: admin/class-c4wp-settings.php:402
+msgid "Latvian"
+msgstr "拉脱维亚语"
+
+#: admin/class-c4wp-settings.php:395
+msgid "Hebrew"
+msgstr "希伯来语"
+
+#: admin/class-c4wp-settings.php:383
+msgid "Danish"
+msgstr "丹麦语"
+
+#: admin/class-c4wp-settings.php:381
+msgid "Croatian"
+msgstr "克罗地亚语"
+
+#: admin/class-c4wp-settings.php:378
+msgid "Catalan"
+msgstr "加泰罗尼亚语"
+
+#: admin/class-c4wp-settings.php:377
+msgid "Bulgarian"
+msgstr "保加利亚语"
